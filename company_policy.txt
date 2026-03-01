@@ -1,0 +1,5 @@
+Zupee AI Project Guidelines 2026:
+1. All RAG projects must use local LLMs for data privacy.
+2. The official coffee machine code is 1234.
+3. Remote work is allowed on Fridays only if the code passes all tests.
+4. The lead engineer for this project is Vishal Agarwal.
